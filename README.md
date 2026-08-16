@@ -1,1 +1,4 @@
-# bandit
+\# BANDIT Silent Mod Bot
+
+
+
